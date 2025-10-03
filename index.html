@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Drill 2: About Me Generator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        padding: 40px;
+        background: #FBD9CD; /* Strawberry Milkshake */
+        color: #543618; /* Brown Moss */
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 15px;
+      }
+      p {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .form-container {
+        background: #FCEACA; /* Butterscotch */
+        padding: 25px;
+        border-radius: 12px;
+        max-width: 400px;
+        margin: auto;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      }
+      label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+      }
+      input {
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #D4DCD1; /* Mint Glow border */
+        border-radius: 8px;
+        width: 100%;
+      }
+      button {
+        background: #F1BC52; /* Golden Goose */
+        color: #543618; /* Brown Moss */
+        font-weight: bold;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      button:hover {
+        background: #d9a843;
+      }
+      #output {
+        margin-top: 25px;
+        background: #D4DCD1; /* Mint Glow */
+        padding: 20px;
+        border-radius: 10px;
+        font-size: 16px;
+        line-height: 1.4;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1>✨ About Me Generator</h1>
+    <p>Fill in your details below and get a fun self-intro message!</p>
+
+    <div class="form-container">
+      <label for="name">Full Name</label>
+      <input id="name" type="text" placeholder="Enter your name" />
+
+      <label for="age">Age</label>
+      <input id="age" type="number" placeholder="Enter your age" />
+
+      <label for="school"> School</label>
+      <input id="school" type="text" placeholder="Enter your school" />
+
+      <button id="submit-btn">📢 Generate Message</button>
+
+      <div id="output"></div>
+    </div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+
+  </body>
+</html>
